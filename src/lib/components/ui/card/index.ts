@@ -1,25 +1,21 @@
-import Root from "./card.svelte";
-import Content from "./card-content.svelte";
-import Description from "./card-description.svelte";
-import Footer from "./card-footer.svelte";
-import Header from "./card-header.svelte";
-import Title from "./card-title.svelte";
-import Action from "./card-action.svelte";
+import Card from "./card.svelte";
+import CardContent from "./card-content.svelte";
+import CardDescription from "./card-description.svelte";
+import CardFooter from "./card-footer.svelte";
+import CardHeader from "./card-header.svelte";
+import CardTitle from "./card-title.svelte";
 
 export {
-	Root,
-	Content,
-	Description,
-	Footer,
-	Header,
-	Title,
-	Action,
-	//
-	Root as Card,
-	Content as CardContent,
-	Description as CardDescription,
-	Footer as CardFooter,
-	Header as CardHeader,
-	Title as CardTitle,
-	Action as CardAction,
+    Card,
+    Card as Root,
+    CardContent,
+    CardContent as Content,
+    CardDescription,
+    CardDescription as Description,
+    CardFooter,
+    CardFooter as Footer,
+    CardHeader,
+    CardHeader as Header,
+    CardTitle,
+    CardTitle as Title,
 };

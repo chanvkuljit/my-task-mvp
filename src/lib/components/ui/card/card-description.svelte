@@ -1,20 +1,9 @@
 <script lang="ts">
-	import type { HTMLAttributes } from "svelte/elements";
-	import { cn, type WithElementRef } from "$lib/utils.js";
+	import { cn } from '$lib/utils';
 
-	let {
-		ref = $bindable(null),
-		class: className,
-		children,
-		...restProps
-	}: WithElementRef<HTMLAttributes<HTMLParagraphElement>> = $props();
+	let { class: className = undefined, children, ...restProps } = $props();
 </script>
 
-<p
-	bind:this={ref}
-	data-slot="card-description"
-	class={cn("text-muted-foreground text-sm", className)}
-	{...restProps}
->
+<p class={cn('text-muted-foreground text-sm', className)} {...restProps}>
 	{@render children?.()}
 </p>

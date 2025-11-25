@@ -1,20 +1,17 @@
 <script lang="ts">
-	import { Label as LabelPrimitive } from "bits-ui";
-	import { cn } from "$lib/utils.js";
+	import { Label as BitsLabel } from 'bits-ui';
+	import { cn } from '$lib/utils';
 
-	let {
-		ref = $bindable(null),
-		class: className,
-		...restProps
-	}: LabelPrimitive.RootProps = $props();
+	let { class: className = undefined, ref = $bindable(null), children, ...restProps } = $props();
 </script>
 
-<LabelPrimitive.Root
+<BitsLabel.Root
 	bind:ref
-	data-slot="label"
 	class={cn(
-		"flex select-none items-center gap-2 text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-50 group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50",
+		'text-sm leading-none font-medium peer-disabled:cursor-not-allowed peer-disabled:opacity-70',
 		className
 	)}
 	{...restProps}
-/>
+>
+	{@render children?.()}
+</BitsLabel.Root>
