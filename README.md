@@ -13,7 +13,7 @@ A full-stack task management application built with SvelteKit, Supabase, and Tai
 
 The application is deployed and accessible here:
 
-**URL:** `https://kuldeep-proxie-studio-internship.vercel.app/`
+**URL:** `[https://kuldeep-proxie-studio-internship.vercel.app/]`
 
 You can use the following credentials for a quick demonstration:
 - **Email:** `kuldeepdave41@gmail.com`
