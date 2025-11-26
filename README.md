@@ -4,7 +4,7 @@ A full-stack task management application built with SvelteKit, Supabase, and Tai
 
 ## Screenshots
 
-*(Placeholder: Add screenshots of your application here. For example: Login Page, Registration Page, Main Dashboard, New/Edit Task Modal)*
+*screenshots of application here. For example: Login Page, Registration Page, Main Dashboard, New/Edit Task Modal*
 
 ![Login Page](screenshots\Login.png)
 ![Task Dashboard](screenshots\Task_deskboard.png)
@@ -13,7 +13,7 @@ A full-stack task management application built with SvelteKit, Supabase, and Tai
 
 The application is deployed and accessible here:
 
-**URL:** `[Your Deployed App URL]`
+**URL:** `https://kuldeep-proxie-studio-internship.vercel.app/`
 
 You can use the following credentials for a quick demonstration:
 - **Email:** `kuldeepdave41@gmail.com`
