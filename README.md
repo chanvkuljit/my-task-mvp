@@ -6,7 +6,7 @@ A full-stack task management application built with SvelteKit, Supabase, and Tai
 
 *screenshots of application here. For example: Login Page, Registration Page, Main Dashboard, New/Edit Task Modal*
 
-![Login Page](screenshots\Login.png)
+![Login Page](screenshots/Login.png)
 ![Task Dashboard](screenshots\Task_deskboard.png)
 
 ## Live Demo
