@@ -52,14 +52,14 @@ Follow these steps to set up the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone [Your-Repository-URL]
-cd [repository-folder-name]
+git clone https://github.com/chanvkuljit/my-task-mvp.git
+cd my-task-mvp
 ```
 
 ### 2. Install Dependencies
 
 ```bash
-pnpm install
+npm install
 ```
 
 ### 3. Set Up Environment Variables
@@ -68,8 +68,8 @@ Create a `.env` file in the root of the project and add the following environmen
 
 ```env
 // filepath: .env
-PUBLIC_SUPABASE_URL="your-supabase-project-url"
-PUBLIC_SUPABASE_ANON_KEY="your-supabase-anon-key"
+PUBLIC_SUPABASE_URL="https://qleunruxzwoqazuxfkdh.supabase.co"
+PUBLIC_SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFsZXVucnV4endvcWF6dXhma2RoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM2NTc1MzcsImV4cCI6MjA3OTIzMzUzN30.dKr7Gqp8Pdbii4lM0Urh4zQpMBFZs-yUf9qvHkqtOCc"
 ```
 
 ### 4. Set Up Supabase Database
